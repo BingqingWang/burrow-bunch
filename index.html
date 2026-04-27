@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Burrow Bunch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="game-panel" aria-label="Burrow Bunch game">
+      <div class="topbar">
+        <div>
+          <p class="eyebrow">Local multiplayer meadow scramble</p>
+          <h1>Burrow Bunch</h1>
+        </div>
+        <div class="match-controls">
+          <button id="startBtn" type="button">Start Round</button>
+          <button id="resetBtn" type="button" class="secondary">Reset</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="game" width="960" height="600" aria-label="Four player animal game"></canvas>
+        <div id="message" class="message">Press Start Round</div>
+      </div>
+
+      <div class="scoreboard" id="scoreboard" aria-label="Scores"></div>
+    </section>
+
+    <aside class="side-panel" aria-label="How to play">
+      <h2>Controls</h2>
+      <div class="control-grid">
+        <article>
+          <strong>Capybara</strong>
+          <span>WASD</span>
+          <small>Calm splash: slows nearby rivals</small>
+        </article>
+        <article>
+          <strong>Anteater</strong>
+          <span>IJKL</span>
+          <small>Tongue reach: grabs snacks from farther away</small>
+        </article>
+        <article>
+          <strong>Armadillo</strong>
+          <span>Arrow keys</span>
+          <small>Shell roll: safer through cactus patches, but slow to grow</small>
+        </article>
+        <article>
+          <strong>Large Rabbit</strong>
+          <span>TFGH</span>
+          <small>Long hop: fastest in open grass</small>
+        </article>
+      </div>
+      <p class="rule">Collect glowing snacks for 2 minutes and keep growing. When you are much bigger than another animal, touch them to eat them out of the match.</p>
+    </aside>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
